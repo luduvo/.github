@@ -1,4 +1,4 @@
-<img src=".github//assets//banner.png" alt="Luduvo" width="100%">
+<img src="../assets/banner.png" alt="Luduvo" width="100%">
 
 ## What is Luduvo?
 
