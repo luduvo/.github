@@ -8,4 +8,4 @@ Join groups, make new friends, trade limited items, and join a community of peop
 
 ## Can I be apart of this?
 
-We're always looking for developers to bring onto our team! If you're an experienced with C/C++, Go, or Svelte, email your resume to careers@luduvo.com!
+We're always looking for developers to bring onto our team! If you're experienced with C/C++, Go, or Svelte, email your resume to careers@luduvo.com or visit [luduvo.careers](https://luduvo.careers)!
